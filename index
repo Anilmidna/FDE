@@ -618,7 +618,7 @@ function toggleDay(trackKey, n) {
     el.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }
 }
-
+<!-- rebuild -->
 renderProgressionTable();
 renderTabs();
 setActiveTrack("fde4");
